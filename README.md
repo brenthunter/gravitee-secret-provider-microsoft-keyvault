@@ -36,8 +36,6 @@ secrets:
         tenantId: ...
         clientId: ...
         clientSecret: ... #Not used when using sslCertificateFile
-        # Other optional settings
-        # sslVerify: true
         # sslCertificateFile: ....pfx
     watch:
       enabled: true
@@ -61,8 +59,6 @@ api:
               tenantId: ...
               clientId: ...
               clientSecret: ... #Not used when using sslCertificateFile
-              # Other optional settings
-              # sslVerify: true
               # sslCertificateFile: ....pfx
           watch:
            enabled: true
